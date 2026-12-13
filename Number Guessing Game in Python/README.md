@@ -1,6 +1,6 @@
-Number Guessing Game to test your luck
+# Number Guessing Game to test your luck
 
-Step-by-Step Instructions:
+# Step-by-Step Instructions:
 1. Open Terminal.
    * Windows: Open Command Prompt, Powershell, or Windows Terminal.
    * macOS/Linux: Open Terminal app.
