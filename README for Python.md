@@ -1,6 +1,6 @@
-Number Guessing Game to test your luck
+# Number Guessing Game in Python
 
-Step-by-Step Instructions:
+# Step-by-Step Instructions to run:
 1. Open Terminal.
    * Windows: Open Command Prompt, Powershell, or Windows Terminal.
    * macOS/Linux: Open Terminal app.
@@ -11,7 +11,7 @@ Step-by-Step Instructions:
    "cd C:\Users\YourUser\Downloads\Number Guessing Game"
    change "YourUser" with your computers username.
    and press Enter.
-4. Run the python file. #WARNING: Make sure that Python is already installed in your computer before entering or else it will show an error.
+4. Run the python file. # WARNING: Make sure that Python is already installed in your computer before entering or else it will show an error.
    * Windows: type in terminal "python numberguessinggame.py".
    * macOS/Linux: "python3 numberguessinggame.py".
 
