@@ -1,4 +1,4 @@
-# Number Guessing Game to test your luck
+# Number Guessing Game in Python
 
 # Step-by-Step Instructions:
 1. Open Terminal.
