@@ -1,6 +1,6 @@
 # Number Guessing Game in Python
 
-# Step-by-Step Instructions:
+# Step-by-Step Instructions to run:
 1. Open Terminal.
    * Windows: Open Command Prompt, Powershell, or Windows Terminal.
    * macOS/Linux: Open Terminal app.
