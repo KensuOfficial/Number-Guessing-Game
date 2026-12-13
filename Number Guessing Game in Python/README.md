@@ -11,7 +11,7 @@
    "cd C:\Users\YourUser\Downloads\Number Guessing Game"
    change "YourUser" with your computers username.
    and press Enter.
-4. Run the python file. #WARNING: Make sure that Python is already installed in your computer before entering or else it will show an error.
+4. Run the python file. # WARNING: Make sure that Python is already installed in your computer before entering or else it will show an error.
    * Windows: type in terminal "python numberguessinggame.py".
    * macOS/Linux: "python3 numberguessinggame.py".
 
